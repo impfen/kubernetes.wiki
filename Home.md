@@ -5,7 +5,9 @@ There are (currently) three environments, dev-cd, test and demo. The policy for 
 ## dev-cd
 
 Always corresponds to the top of the main branch on all repositories.  
-A commit in one of the repos ([`services-inoeg`](https://github.com/impfen/services-inoeg), [`apps-inoeg`](https://github.com/impfen/apps-inoeg), [`kubernetes`](https://github.com/impfen/kubernetes)) triggers an automatic deployment to https://dev-cd.impfterm.in.  
+A commit in one of the repos ([`services-inoeg`](https://github.com/impfen/services-inoeg), [`apps-inoeg`](https://github.com/impfen/apps-inoeg), [`kubernetes`](https://github.com/impfen/kubernetes)) triggers an automatic deployment to   
+https://dev-cd.impfterm.in.  
+
 The database is always flushed and a mediator key installed on every deployment.  
 Deployment is done from a github action, using a kubectl in a repo secret.
 
